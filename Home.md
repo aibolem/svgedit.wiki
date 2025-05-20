@@ -1,5 +1,8 @@
-[Welcome to the svgedit wiki!
-](https://github.com/aibolem/svgedit/wiki/Home)
+[Welcome to the svgedit wiki!](https://github.com/aibolem/svgedit/wiki/Home)
+
+https://aibolem.github.io/svgedit/dist/editor/index.html
+
+![image](https://github.com/user-attachments/assets/6645baac-0aaa-4e0d-9880-71d9712244c7)
 
 
 

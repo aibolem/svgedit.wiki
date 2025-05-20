@@ -1,4 +1,6 @@
-Welcome to the svgedit wiki!
+[Welcome to the svgedit wiki!
+](https://github.com/aibolem/svgedit/wiki/Home)
+
 
 
 20 links to work on

@@ -9,3 +9,21 @@ https://aibolem.github.io/svgedit/dist/editor/index.html
 20 links to work on
 
 https://github.com/search?q=repo%3ASVG-Edit%2Fsvgedit++language%3AHTML&type=code
+
+
+# Advanced svg's
+
+https://barionleg.github.io/composit-numbers/index.html
+
+<img width="1320" height="600" alt="image" src="https://github.com/user-attachments/assets/1590ee44-a158-4989-84a1-3c143e001d6a" />
+
+https://github.com/barionleg/composit-numbers/wiki/Home
+
+
+https://barionleg.github.io/comamino-polymer/build/cobaldb/index.html
+
+https://barionleg.github.io/comamino-polymer/jigsaw.html
+
+https://barionleg.github.io/comamino-polymer/circpuzzlee.html
+
+

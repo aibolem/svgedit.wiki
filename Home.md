@@ -26,4 +26,6 @@ https://barionleg.github.io/comamino-polymer/jigsaw.html
 
 https://barionleg.github.io/comamino-polymer/circpuzzlee.html
 
+https://barionleg.github.io/colorbrewerY/Clock/temphica2.html
 
+<img width="1306" height="604" alt="image" src="https://github.com/user-attachments/assets/5a3fe320-05eb-40a1-9022-b5fa5e5d6ef3" />
